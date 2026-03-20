@@ -98,9 +98,11 @@ git clone <your-repo-link>
 
 ## 📷 Demo
 
-(Add screenshots here: homepage, admin dashboard, product page)
-
----
+![alt text](<Screenshot 2026-03-20 165031.png>)
+![alt text](<Screenshot 2026-03-20 165039.png>) !
+![alt text](<Screenshot 2026-03-20 165100.png>)
+![alt text](<Screenshot 2026-03-20 165423.png>) !
+![alt text](<Screenshot 2026-03-20 165121.png>)![alt text](<Screenshot 2026-03-20 165134.png>) !
 
 ## 👤 Author
 
